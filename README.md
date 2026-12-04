@@ -1,5 +1,5 @@
 # 🌍 Hey, I’m Shreesaraan Devarajan! 🚀
-## 👨‍💻 Big Data Enthusiast | Aspiring Data Engineer  
+## 👨‍💻 Data Engineer | Python • SQL • Apache Spark • Azure • Databricks 
 
 Currently **Associate Software Engineer** at **Accenture**, diving into the world of **Big Data** and **Data Engineering**. I love working with data—transforming raw information into meaningful insights, optimizing workflows, and building scalable data solutions.
 
